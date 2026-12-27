@@ -4,11 +4,11 @@
   <p>
     <em>I build production software where LLMs are part of the architecture — not a demo.</em>
   </p>
-  <p>
-    <a href="https://frakodev.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-frakodev.com-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://www.linkedin.com/in/franciscorozco/?locale=en_US" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:frakodev.code@gmail.com"><img src="https://img.shields.io/badge/Email-frakodev.code@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  </p>
+<p>
+  <a href="https://frakodev.com"><img src="https://img.shields.io/badge/Portfolio-Visit-2563eb?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/franciscorozco/?locale=en_US"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:frakodev.code@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge" alt="Email" /></a>
+</p>
   <p>
     <img src="https://img.shields.io/badge/Based%20in-Caracas,%20VE%20(UTC%E2%88%924)-334155?style=flat-square" alt="Location" />
     <img src="https://img.shields.io/badge/Open%20to-Remote%20%7C%20International-16a34a?style=flat-square" alt="Availability" />
